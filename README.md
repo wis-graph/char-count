@@ -36,3 +36,7 @@ hooks/hooks.json                  알림 훅
 .mcp.json                         MCP 서버 선언
 servers/글자수서버.py              MCP 서버
 ```
+
+## 사용
+
+글이 있는 폴더에서 「자기소개.txt 200자로 줄여줘」라고 입력합니다.
