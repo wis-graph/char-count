@@ -17,7 +17,7 @@ Claude 데스크톱 앱에서는 이 저장소의 주소를 주고 「설치해�
 
 | 종류 | 이름 | 하는 일 |
 |---|---|---|
-| 스킬 | `글자수-맞추기` | "300자로 줄여 줘"처럼 글자 수가 걸린 요청에서 글을 줄이고, `scripts/count.py`로 센 글자 수가 제한에 맞을 때까지 고칩니다. |
+| 스킬 | `fit-length` | "300자로 줄여 줘"처럼 글자 수가 걸린 요청에서 글을 줄이고, `scripts/count.py`로 센 글자 수가 제한에 맞을 때까지 고칩니다. |
 | 훅 | `Stop`, `Notification` | Claude가 작업을 끝냈을 때, 확인이 필요할 때 알림을 띄웁니다. (macOS와 Windows) |
 | MCP 서버 | `char-count` (`count_chars` 도구) | 글을 넣으면 공백 포함·공백 제외 글자 수를 세어 줍니다. |
 
@@ -31,7 +31,7 @@ Claude 데스크톱 앱에서는 이 저장소의 주소를 주고 「설치해�
 ```
 .claude-plugin/plugin.json        플러그인 이름·버전
 .claude-plugin/marketplace.json   이 저장소를 마켓플레이스로 쓰기 위한 목록
-skills/글자수-맞추기/              스킬 (SKILL.md, scripts/count.py)
+skills/fit-length/                 스킬 (SKILL.md, scripts/count.py)
 hooks/hooks.json                  알림 훅
 .mcp.json                         MCP 서버 선언
 servers/글자수서버.py              MCP 서버
