@@ -45,6 +45,7 @@ def check() -> None:
     assert count("") == (0, 0)
     assert count(normalize("NFD", "한글")) == (2, 2)  # 자모가 나뉜 글도 글자 수는 같다
     assert count_chars("가 나") == "공백 포함 3자, 공백 제외 2자"
+    sys.stdout.reconfigure(encoding="utf-8")
     print("점검 통과")
 
 

@@ -1,6 +1,6 @@
 """공백과 줄바꿈을 포함한 글자 수를 센다.
 
-사용법: python3 count.py 파일 [제한]
+사용법: python count.py 파일 [제한]
 파일 맨 앞뒤의 공백과 빈 줄은 세지 않는다.
 종료 코드: 0 통과, 1 초과 또는 부족
 """
@@ -23,6 +23,7 @@ def judge(count, limit):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows에서 한글이 깨지지 않게 한다
     if len(sys.argv) not in (2, 3):
         sys.exit(__doc__)
     count = count_chars(Path(sys.argv[1]).read_text(encoding="utf-8-sig"))
